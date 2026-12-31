@@ -1,0 +1,5 @@
+{"run_id":"7271ad2a-fc04-4ab2-83ed-b53593c9b0b4","timestamp":"2026-12-31T19:31:05.075089Z","source_id":"normograma","stage":"monitor","status":"ok","detail":"HTTP 200 — 14070 chars"}
+{"run_id":"7271ad2a-fc04-4ab2-83ed-b53593c9b0b4","timestamp":"2026-12-31T19:31:05.144650Z","source_id":"normograma","stage":"snapshot","status":"ok","detail":"hash=sha256:77cfa7f1eebcbd724ad norms=19"}
+{"run_id":"7271ad2a-fc04-4ab2-83ed-b53593c9b0b4","timestamp":"2026-12-31T19:31:05.144834Z","source_id":"normograma","stage":"compare","status":"ok","detail":"hash_changed=False diffs=0 suspect=False"}
+{"run_id":"7271ad2a-fc04-4ab2-83ed-b53593c9b0b4","timestamp":"2026-12-31T19:31:05.144891Z","source_id":"normograma","stage":"pipeline","status":"skipped","detail":"No changes detected"}
+{"run_id":"7271ad2a-fc04-4ab2-83ed-b53593c9b0b4","timestamp":"2026-12-31T19:31:05.160361Z","source_id":"normograma","stage":"report","status":"ok","detail":"Saved: reports/reporte_dian_2026-12-31_7271ad2a.docx (0 changes)"}
