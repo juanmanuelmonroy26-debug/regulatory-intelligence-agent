@@ -1,0 +1,5 @@
+{"run_id":"e1e758e8-125f-430b-b8ee-a49da12c88d8","timestamp":"2027-01-01T19:27:41.746822Z","source_id":"normograma","stage":"monitor","status":"ok","detail":"HTTP 200 — 14070 chars"}
+{"run_id":"e1e758e8-125f-430b-b8ee-a49da12c88d8","timestamp":"2027-01-01T19:27:41.802742Z","source_id":"normograma","stage":"snapshot","status":"ok","detail":"hash=sha256:77cfa7f1eebcbd724ad norms=19"}
+{"run_id":"e1e758e8-125f-430b-b8ee-a49da12c88d8","timestamp":"2027-01-01T19:27:41.802936Z","source_id":"normograma","stage":"compare","status":"ok","detail":"hash_changed=False diffs=0 suspect=False"}
+{"run_id":"e1e758e8-125f-430b-b8ee-a49da12c88d8","timestamp":"2027-01-01T19:27:41.803054Z","source_id":"normograma","stage":"pipeline","status":"skipped","detail":"No changes detected"}
+{"run_id":"e1e758e8-125f-430b-b8ee-a49da12c88d8","timestamp":"2027-01-01T19:27:41.827208Z","source_id":"normograma","stage":"report","status":"ok","detail":"Saved: reports/reporte_dian_2027-01-01_e1e758e8.docx (0 changes)"}
